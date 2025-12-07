@@ -1,0 +1,8 @@
+stages:
+  - test
+  
+lint_dockerfile:
+  image: hadolint/hadolint:latest-debian
+  stage: test
+  script:
+    - hadolint Dockerfile.b
